@@ -3,7 +3,7 @@
 3. Server-side
     1. [[Directory Structure|Server-Side-Directory-Structure]]
     2. [[Map Format|Map-Format]]
-    3. [[Users / Sessions|Users_Sessions]]
+    3. [[Users / Sessions|Users---Sessions]]
 2. Client-side
     1. [[Directory structure|Client-Side-Directory-Structure]]
     2. [[Map-API (mapi)|Map-API]]

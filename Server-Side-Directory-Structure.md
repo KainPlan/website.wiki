@@ -28,11 +28,11 @@ The `lib` folder contains different Node modules and their configuration files -
 
 #### db.js
 
-This is the database-access module. All functions necessary for storing and retrieving data from the MySQL-Database housing user- and session-data ([[Users / Sessions|Users_Sessions]]) are implemented here. The following are some of the most important ones: 
+This is the database-access module. All functions necessary for storing and retrieving data from the MySQL-Database housing user- and session-data ([[Users / Sessions|Users---Sessions]]) are implemented here. The following are some of the most important ones: 
 
 ##### `get_user(uname: string, cb: (err: Error, user: KPUserEntry))`
 
-As the name suggests, this function is used to retrieve a user's entry from the `users` table. (Attributes of users are mentioned in [[Users / Sessions|Users_Sessions]]).
+As the name suggests, this function is used to retrieve a user's entry from the `users` table. (Attributes of users are mentioned in [[Users / Sessions|Users---Sessions]]).
 
 What it will pretty much do is, execute the following SQL-Query ...
 
@@ -58,7 +58,7 @@ If the query fails, `cb` will receive the error in question, otherwise, `err` is
 
 ##### `get_priv(pid: int, cb: (err: Error, priv: KPPrivEntry)`
 
-Used to get the set of privileges specified by the given `pid` (privilege id). _For a better understanding of privileges have a look at [[Users / Sessions|Users_Sessions]]_
+Used to get the set of privileges specified by the given `pid` (privilege id). _For a better understanding of privileges have a look at [[Users / Sessions|Users---Sessions]]_
 
 ```
 SELECT  *
