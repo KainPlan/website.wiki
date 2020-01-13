@@ -1,5 +1,5 @@
-1. [Home](./Home.md)
-2. [Table of Contents](./Table-of-Contents.md)
+1. [[Home|Home]]
+2. [[Table of Contents|Table-of-Contents]]
 3. Server-side
     1. Directory structure
     2. Map format
