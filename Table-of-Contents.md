@@ -2,6 +2,7 @@
 2. [[Table of Contents|Table-of-Contents]]
 3. Server-side
     1. [[Directory Structure|Server-Side-Directory-Structure]]
+        * [[Files - Documentation|Server-Side-Files-Documentation]]
     2. [[Map Format|Map-Format]]
     3. [[Users / Sessions|Users---Sessions]]
 2. Client-side

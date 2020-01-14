@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" 
+    xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="623px" height="709px" viewBox="-0.5 -0.5 623 709">
+    <defs>
+        <style type="text/css">ul { margin-top: 0px; margin-bottom: 10px } &#xa;ol { margin-top: 0px; margin-bottom: 10px } &#xa;ul { margin-top: 0px; margin-bottom: 10px } &#xa;ol { margin-top: 0px; margin-bottom: 10px } &#xa;ul { margin-top: 0px; margin-bottom: 10px } &#xa;ol { margin-top: 0px; margin-bottom: 10px } &#xa;</style>
+    </defs>
+    <g>
+        <path d="M 258 154 L 224 154 L 196.87 154" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 191.62 154 L 198.62 150.5 L 196.87 154 L 198.62 157.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(216.5,131.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="15" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; white-space: nowrap; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;">No</div>
+                    </div>
+                </foreignObject>
+                <svg width="15" height="12" style="width: 15px; height: 12px;">
+                    <defs>
+                        <path id="2X3rJfaAggw6uQiQ" d="M0,12.6 h15.34375"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#2X3rJfaAggw6uQiQ" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">No</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 358 154 L 394 154 L 394 153 L 424.63 153" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 429.88 153 L 422.88 156.5 L 424.63 153 L 422.88 149.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(380.5,134.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="20" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; white-space: nowrap; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;">Yes</div>
+                    </div>
+                </foreignObject>
+                <svg width="20" height="12" style="width: 20px; height: 12px;">
+                    <defs>
+                        <path id="uX3rJfaAggw6uQiR" d="M0,12.6 h19.578125"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#uX3rJfaAggw6uQiR" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">Yes</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 307.5 103.5 L 357.5 153.5 L 307.5 203.5 L 257.5 153.5 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(259.5,139.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">"token" cookie present?</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="26" style="width: 95px; height: 26px;">
+                    <defs>
+                        <path id="eX3rJfaAggw6uQiS" d="M0,12.6 h95 M0,27 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#eX3rJfaAggw6uQiS">
+                            <tspan xml:space="preserve">"token" cookie present?</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 121.11 123.5 L 159.89 123.5 C 176.79 123.5 190.5 136.93 190.5 153.5 C 190.5 170.07 176.79 183.5 159.89 183.5 L 121.11 183.5 C 104.21 183.5 90.5 170.07 90.5 153.5 C 90.5 136.93 104.21 123.5 121.11 123.5 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(92.5,132.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="40" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">cb is called with error "missing cookie"</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="40" style="width: 95px; height: 40px;">
+                    <defs>
+                        <path id="BX3rJfaAggw6uQiT" d="M0,12.6 h95 M0,27 h95 M0,41.4 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#BX3rJfaAggw6uQiT">
+                            <tspan xml:space="preserve">cb is called with error "missing cookie"</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 308 61 L 308 82 L 308 97.13" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 308 102.38 L 304.5 95.38 L 308 97.13 L 311.5 95.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <ellipse cx="307.5" cy="31" rx="50" ry="30" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(259.5,17.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">verify_request is called</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="26" style="width: 95px; height: 26px;">
+                    <defs>
+                        <path id="hX3rJfaAggw6uQiU" d="M0,12.6 h95 M0,27 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#hX3rJfaAggw6uQiU">
+                            <tspan xml:space="preserve">verify_request is called</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 481 184 L 481 197.13" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 481 202.38 L 477.5 195.38 L 481 197.13 L 484.5 195.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="431" y="122.5" width="100" height="61" rx="3.66" ry="3.66" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(432.5,132.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="40" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">call session.get with callback sess_cb</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="40" style="width: 95px; height: 40px;">
+                    <defs>
+                        <path id="xX3rJfaAggw6uQiV" d="M0,12.6 h95 M0,27 h95 M0,41.4 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#xX3rJfaAggw6uQiV">
+                            <tspan xml:space="preserve">call session.get with callback sess_cb</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 481 230 L 481 240 L 308 240 L 308 244.13" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 308 249.38 L 304.5 242.38 L 308 244.13 L 311.5 242.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="431" y="203.5" width="100" height="26" rx="1.56" ry="1.56" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(474.5,209.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="11" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 11px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">...</div>
+                    </div>
+                </foreignObject>
+                <svg width="11" height="12" style="width: 11px; height: 12px;">
+                    <defs>
+                        <path id="JX3rJfaAggw6uQiW" d="M0.484375,12.6 h10.015625"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#JX3rJfaAggw6uQiW" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">...</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 308 306 L 308 320.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 308 325.88 L 304.5 318.88 L 308 320.63 L 311.5 318.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="257.5" y="250.5" width="100" height="55" rx="3.3" ry="3.3" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(259.5,257.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="40" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">session.get finishes; sess_cb is called</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="40" style="width: 95px; height: 40px;">
+                    <defs>
+                        <path id="ZX3rJfaAggw6uQiX" d="M0,12.6 h95 M0,27 h95 M0,41.4 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#ZX3rJfaAggw6uQiX">
+                            <tspan xml:space="preserve">session.get finishes; sess_cb is called</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 358 377 L 382.63 377" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 387.88 377 L 380.88 380.5 L 382.63 377 L 380.88 373.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 258 377 L 195 377 L 195 435.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 195 440.88 L 191.5 433.88 L 195 435.63 L 198.5 433.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 307.5 326.5 L 357.5 376.5 L 307.5 426.5 L 257.5 376.5 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(259.5,362.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">error (err) present?</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="26" style="width: 95px; height: 26px;">
+                    <defs>
+                        <path id="FX3rJfaAggw6uQiY" d="M0,12.6 h95 M0,27 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#FX3rJfaAggw6uQiY">
+                            <tspan xml:space="preserve">error (err) present?</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 489 377 L 513.63 377" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 518.88 377 L 511.88 380.5 L 513.63 377 L 511.88 373.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="388.5" y="358" width="100" height="37" rx="2.22" ry="2.22" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(403.5,369.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="69" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 71px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">call err_hndlr</div>
+                    </div>
+                </foreignObject>
+                <svg width="69" height="12" style="width: 69px; height: 12px;">
+                    <defs>
+                        <path id="VX3rJfaAggw6uQiZ" d="M0.8125,12.6 h69.375"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#VX3rJfaAggw6uQiZ" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">call err_hndlr</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 550.11 346.5 L 588.89 346.5 C 605.79 346.5 619.5 359.93 619.5 376.5 C 619.5 393.07 605.79 406.5 588.89 406.5 L 550.11 406.5 C 533.21 406.5 519.5 393.07 519.5 376.5 C 519.5 359.93 533.21 346.5 550.11 346.5 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(521.5,362.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">call cb with Error 500</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="26" style="width: 95px; height: 26px;">
+                    <defs>
+                        <path id="1X3rJfaAggw6uQia" d="M0,12.6 h95 M0,27 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#1X3rJfaAggw6uQia">
+                            <tspan xml:space="preserve">call cb with Error 500</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <g transform="translate(357.5,361.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="20" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 20px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">Yes</div>
+                    </div>
+                </foreignObject>
+                <svg width="20" height="12" style="width: 20px; height: 12px;">
+                    <defs>
+                        <path id="tX3rJfaAggw6uQib" d="M0.203125,12.6 h19.578125"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#tX3rJfaAggw6uQib" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">Yes</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 145 492 L 111.37 492" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 106.12 492 L 113.12 488.5 L 111.37 492 L 113.12 495.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 245 492 L 277.13 492" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 282.38 492 L 275.38 495.5 L 277.13 492 L 275.38 488.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 194.5 442 L 244.5 492 L 194.5 542 L 144.5 492 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(146.5,478.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">was a session found?</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="26" style="width: 95px; height: 26px;">
+                    <defs>
+                        <path id="dX3rJfaAggw6uQic" d="M0,12.6 h95 M0,27 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#dX3rJfaAggw6uQic">
+                            <tspan xml:space="preserve">was a session found?</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <g transform="translate(219.5,361.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="16" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 16px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">No</div>
+                    </div>
+                </foreignObject>
+                <svg width="16" height="12" style="width: 16px; height: 12px;">
+                    <defs>
+                        <path id="DX3rJfaAggw6uQid" d="M0.328125,12.6 h15.34375"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#DX3rJfaAggw6uQid" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">No</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 55 515 L 55 525 L 55 526.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 55 531.88 L 51.5 524.88 L 55 526.63 L 58.5 524.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="4.5" y="469.5" width="100" height="45" rx="2.7" ry="2.7" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(6.5,478.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">remove client's token cookie</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="26" style="width: 95px; height: 26px;">
+                    <defs>
+                        <path id="jX3rJfaAggw6uQie" d="M0,12.6 h95 M0,27 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#jX3rJfaAggw6uQie">
+                            <tspan xml:space="preserve">remove client's token cookie</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 33.56 533 L 75.44 533 C 93.7 533 108.5 546.43 108.5 563 C 108.5 579.57 93.7 593 75.44 593 L 33.56 593 C 15.3 593 0.5 579.57 0.5 563 C 0.5 546.43 15.3 533 33.56 533 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(2.5,549.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="103" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 103px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">call cb with Error: 'no session found!'</div>
+                    </div>
+                </foreignObject>
+                <svg width="103" height="26" style="width: 103px; height: 26px;">
+                    <defs>
+                        <path id="zX3rJfaAggw6uQif" d="M0,12.6 h103 M0,27 h103"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#zX3rJfaAggw6uQif">
+                            <tspan xml:space="preserve">call cb with Error: 'no session found!'</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <g transform="translate(120.5,477.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="16" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 16px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">No</div>
+                    </div>
+                </foreignObject>
+                <svg width="16" height="12" style="width: 16px; height: 12px;">
+                    <defs>
+                        <path id="LX3rJfaAggw6uQig" d="M0.328125,12.6 h15.34375"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#LX3rJfaAggw6uQig" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">No</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 334 531 L 334 544 L 334 550.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 334 555.88 L 330.5 548.88 L 334 550.63 L 337.5 548.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="283.5" y="453" width="100" height="78" rx="4.68" ry="4.68" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(285.5,464.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="54" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">create new KainSession (se) from given sessoin-entry</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="54" style="width: 95px; height: 54px;">
+                    <defs>
+                        <path id="bX3rJfaAggw6uQih" d="M0,12.6 h95 M0,27 h95 M0,41.4 h95 M0,55.8 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#bX3rJfaAggw6uQih">
+                            <tspan xml:space="preserve">create new KainSession (se) from given sessoin-entry</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <g transform="translate(250.5,476.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="20" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 20px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">Yes</div>
+                    </div>
+                </foreignObject>
+                <svg width="20" height="12" style="width: 20px; height: 12px;">
+                    <defs>
+                        <path id="7X3rJfaAggw6uQii" d="M0.203125,12.6 h19.578125"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#7X3rJfaAggw6uQii" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">Yes</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 334 622 L 334 636.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 334 641.88 L 330.5 634.88 L 334 636.63 L 337.5 634.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="283.5" y="557" width="100" height="65" rx="3.9" ry="3.9" fill="#ffffff" stroke="#000000" stroke-width="2" pointer-events="none"/>
+        <g transform="translate(285.5,575.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="95" height="26" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 95px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">use the session (session.use)</div>
+                    </div>
+                </foreignObject>
+                <svg width="95" height="26" style="width: 95px; height: 26px;">
+                    <defs>
+                        <path id="nX3rJfaAggw6uQij" d="M0,12.6 h95 M0,27 h95"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#nX3rJfaAggw6uQij">
+                            <tspan xml:space="preserve">use the session (session.use)</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 308.88 642.5 L 358.12 642.5 C 379.59 642.5 397 656.6 397 674 C 397 691.4 379.59 705.5 358.12 705.5 L 308.88 705.5 C 287.41 705.5 270 691.4 270 674 C 270 656.6 287.41 642.5 308.88 642.5 Z" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(271.5,653.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="122" height="40" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; width: 122px; white-space: normal; overflow-wrap: normal; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;white-space:normal;">call cb with no error, but the KainSession "se"</div>
+                    </div>
+                </foreignObject>
+                <svg width="122" height="40" style="width: 122px; height: 40px;">
+                    <defs>
+                        <path id="XX3rJfaAggw6uQik" d="M0,12.6 h122 M0,27 h122 M0,41.4 h122"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#XX3rJfaAggw6uQik">
+                            <tspan xml:space="preserve">call cb with no error, but the KainSession "se"</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 258 154 L 224 154 L 196.87 154" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 191.62 154 L 198.62 150.5 L 196.87 154 L 198.62 157.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(216.5,131.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="15" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; white-space: nowrap; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;">No</div>
+                    </div>
+                </foreignObject>
+                <svg width="15" height="12" style="width: 15px; height: 12px;">
+                    <defs>
+                        <path id="3X3rJfaAggw6uQil" d="M0,12.6 h15.34375"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#3X3rJfaAggw6uQil" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">No</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 358 154 L 394 154 L 394 153 L 424.63 153" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 429.88 153 L 422.88 156.5 L 424.63 153 L 422.88 149.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <g transform="translate(380.5,134.5)">
+            <switch>
+                <foreignObject style="overflow:visible;" pointer-events="all" width="20" height="12" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: inline-block; font-size: 12px; font-family: Helvetica; color: rgb(0, 0, 0); line-height: 1.2; vertical-align: top; white-space: nowrap; text-align: center;">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display:inline-block;text-align:inherit;text-decoration:inherit;">Yes</div>
+                    </div>
+                </foreignObject>
+                <svg width="20" height="12" style="width: 20px; height: 12px;">
+                    <defs>
+                        <path id="PX3rJfaAggw6uQim" d="M0,12.6 h19.578125"/>
+                    </defs>
+                    <text fill="rgb(0, 0, 0)" font-size="12px" font-family="Helvetica" font-weight="400">
+                        <textPath xlink:href="#PX3rJfaAggw6uQim" startOffset="50%" text-anchor="middle">
+                            <tspan xml:space="preserve">Yes</tspan>
+                        </textPath>
+                    </text>
+                </svg>
+            </switch>
+        </g>
+        <path d="M 308 61 L 308 82 L 308 97.13" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 308 102.38 L 304.5 95.38 L 308 97.13 L 311.5 95.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 481 184 L 481 197.13" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 481 202.38 L 477.5 195.38 L 481 197.13 L 484.5 195.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 481 230 L 481 240 L 308 240 L 308 244.13" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 308 249.38 L 304.5 242.38 L 308 244.13 L 311.5 242.38 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 308 306 L 308 320.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 308 325.88 L 304.5 318.88 L 308 320.63 L 311.5 318.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 358 377 L 382.63 377" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 387.88 377 L 380.88 380.5 L 382.63 377 L 380.88 373.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 258 377 L 195 377 L 195 435.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 195 440.88 L 191.5 433.88 L 195 435.63 L 198.5 433.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 489 377 L 513.63 377" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 518.88 377 L 511.88 380.5 L 513.63 377 L 511.88 373.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 145 492 L 111.37 492" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 106.12 492 L 113.12 488.5 L 111.37 492 L 113.12 495.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 245 492 L 277.13 492" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 282.38 492 L 275.38 495.5 L 277.13 492 L 275.38 488.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 55 515 L 55 525 L 55 526.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 55 531.88 L 51.5 524.88 L 55 526.63 L 58.5 524.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 334 531 L 334 544 L 334 550.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 334 555.88 L 330.5 548.88 L 334 550.63 L 337.5 548.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 334 622 L 334 636.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 334 641.88 L 330.5 634.88 L 334 636.63 L 337.5 634.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+    </g>
+</svg>
