@@ -164,6 +164,8 @@ Simply put - this file stores information relevant to the loading of maps.
 
 The very heart of the backend itself. This is were everything comes together, both the general webserver and the backend logic behind KainPlan are implemented here.
 
+_Most of the functionality provided by this file is covered by [[API-Endpoints|API-Endpoints]], since this file is mainly responsible for web-access._
+
 ### server.log
 
 This is were all errors that have caused an HTTP Error 500 will be logged to in order to discover the cause of them later on.
