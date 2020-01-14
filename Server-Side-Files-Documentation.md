@@ -130,7 +130,7 @@ _Flowchart of the `verify_request` function_
 
 This is the config file for the database-module ([`db.js`](#dbjs)). It contains the essential pieces of information needed in order to allow the module to connect to the MySQL-Database.
 
-```json
+```js
 {
     "host": "[host]",               // The database's host address
     "user": "[username]",           // The database user's username
@@ -143,7 +143,7 @@ This is the config file for the database-module ([`db.js`](#dbjs)). It contains 
 
 This file stores the configuration details needed for handling sessions. It will be loaded from and used in [`session.js`](#sessionjs).
 
-```json
+```js
 {
     "timeout": timeout,             // Specifies how long ([minutes]) sessions should be kept for
     "check_interval": chck_intv     // Is the pause ([minutes]) between checks for inactive sessions
@@ -154,7 +154,7 @@ This file stores the configuration details needed for handling sessions. It will
 
 Simply put - this file stores information relevant to the loading of maps. 
 
-```json
+```js
 {
     "current_map": "[map_name]"     // Specifies the name of the current main map - the one shown to every user
 }
