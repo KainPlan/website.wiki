@@ -59,6 +59,15 @@ _The map data, of course, will be in the regular [[Map format|Map-Format]]._
 
 ... will, instead of returning a map, create a new map or override an older version of a map.
 
+The request's body has to be in the following format:
+```js
+{
+    "map": map              // the map to-be-stored 
+}
+```
+
+_For information on the map format itself, see [[Map-Format|Map-Format]]_
+
 ### `/api/version/:m_name`
 
 **`GET`** **`LOGGED-IN USERS`**
@@ -69,5 +78,41 @@ _The map data, of course, will be in the regular [[Map format|Map-Format]]._
 {
     "success": true,        // indicates a successful request
     "version": "[version]"  // specifies the map's version
+}
+```
+
+### `/api/maps`
+
+**`GET`** **`LOGGED-IN USERS`**
+
+... is used to get a list of all maps available to logged-in users. The response will be of the following format: 
+
+```js
+{
+    "success": true,        // indicates a successful request
+    "maps": [               // array containing all maps
+        {
+            "name": "[m_name]",             // the map-file's name
+            "timestamp": "[timestamp]"      // last-edited timestamp - from OS
+        },
+        ...                                 // of variable length
+    ]
+}
+```
+
+### `/api/login`
+
+**`POST`** **`ANY USER`**
+
+... is responsible for authenticating users and starting sessions. All of the above will be done in the following steps:
+
+![flowchart](media/flowchart-apilogin.svg)
+
+Whereas the request body has to be in the following format:
+
+```js
+{
+    "uname": "[username]",  // the username
+    "pwd": "[password]",    // the password
 }
 ```
