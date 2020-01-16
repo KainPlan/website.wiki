@@ -13,4 +13,3 @@ Both user accounts and sessions are stored in a MySQL-Database which is accessed
 ### Users
 
 User-entities are stored in the `users` table and contain the user's login credentials, as well as further information relevant to KainPlan's functionality.
-
