@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" 
+    xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="559px" height="121px" viewBox="-0.5 -0.5 559 121">
+    <defs>
+        <style type="text/css">ul { margin-top: 0px; margin-bottom: 10px } &#xa;ol { margin-top: 0px; margin-bottom: 10px } &#xa;ul { margin-top: 0px; margin-bottom: 10px } &#xa;ol { margin-top: 0px; margin-bottom: 10px } &#xa;ul { margin-top: 0px; margin-bottom: 10px } &#xa;ol { margin-top: 0px; margin-bottom: 10px } &#xa;</style>
+    </defs>
+    <g>
+        <rect x="0" y="0" width="136" height="99" rx="10" ry="10" fill="#f5b67a" stroke="#000000" pointer-events="none"/>
+        <rect x="0" y="0" width="136" height="99" rx="10" ry="10" fill="none" stroke="#000000" pointer-events="none"/>
+        <path d="M 0 15 L 136 15" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="12px">
+            <text x="67.5" y="11.5">Session</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-weight="bold" font-size="12px">
+            <text x="6.5" y="31.5">ip: varchar(39)</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-weight="bold" font-size="12px">
+            <text x="6.5" y="47.5">token: varchar(16)</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-style="italic" font-size="12px">
+            <text x="6.5" y="63.5">uname: varchar(32)</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-size="12px">
+            <text x="6.5" y="79.5">timestamp: datetime</text>
+        </g>
+        <rect x="202" y="41" width="145" height="77" rx="10" ry="10" fill="#f5b67a" stroke="#000000" pointer-events="none"/>
+        <rect x="202" y="41" width="145" height="77" rx="10" ry="10" fill="none" stroke="#000000" pointer-events="none"/>
+        <path d="M 202 56 L 347 56" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="12px">
+            <text x="274" y="52.5">User</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-weight="bold" font-size="12px">
+            <text x="208.5" y="72.5">uname: varchar(32)</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-size="12px">
+            <text x="208.5" y="88.5">pwd: varchar(64)</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-style="italic" font-size="12px">
+            <text x="208.5" y="104.5">priv: tinyint(3) unsigned</text>
+        </g>
+        <path d="M 136 40 L 156 40 Q 166 40 167.5 49.89 L 170.5 69.61 Q 172 79.5 182 79.5 L 202 79.5" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="none"/>
+        <ellipse cx="155.5" cy="40" rx="5.5" ry="5.5" fill="#ffffff" stroke="#000000" pointer-events="none"/>
+        <path d="M 136 46.5 L 149 40 L 136 33.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 195.5 86 L 195.5 73" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <rect x="407" y="1" width="149" height="69" rx="10" ry="10" fill="#f5b67a" stroke="#000000" pointer-events="none"/>
+        <rect x="407" y="1" width="149" height="69" rx="10" ry="10" fill="none" stroke="#000000" pointer-events="none"/>
+        <path d="M 407 16 L 556 16" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <g fill="#000000" font-family="Helvetica" text-anchor="middle" font-size="12px">
+            <text x="481" y="12.5">Privilege</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-weight="bold" font-size="12px">
+            <text x="413.5" y="32.5">id: tinyint(3) unsigned</text>
+        </g>
+        <g fill="#000000" font-family="Helvetica" font-size="12px">
+            <text x="413.5" y="48.5">admin: tinyint(1)</text>
+        </g>
+        <path d="M 347 85 L 367 85 Q 377 85 377 75 L 377 67.75 Q 377 60.5 377 50.5 L 377 43.25 Q 377 36 387 36 L 407 36" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="none"/>
+        <path d="M 353.5 78.5 L 353.5 91.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <ellipse cx="387.5" cy="36" rx="5.5" ry="5.5" fill="#ffffff" stroke="#000000" pointer-events="none"/>
+        <path d="M 407 29.5 L 394 36 L 407 42.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 136 40 L 156 40 Q 166 40 167.5 49.89 L 170.5 69.61 Q 172 79.5 182 79.5 L 202 79.5" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="none"/>
+        <ellipse cx="155.5" cy="40" rx="5.5" ry="5.5" fill="#ffffff" stroke="#000000" pointer-events="none"/>
+        <path d="M 136 46.5 L 149 40 L 136 33.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 195.5 86 L 195.5 73" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <path d="M 347 85 L 367 85 Q 377 85 377 75 L 377 67.75 Q 377 60.5 377 50.5 L 377 43.25 Q 377 36 387 36 L 407 36" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="none"/>
+        <path d="M 353.5 78.5 L 353.5 91.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+        <ellipse cx="387.5" cy="36" rx="5.5" ry="5.5" fill="#ffffff" stroke="#000000" pointer-events="none"/>
+        <path d="M 407 29.5 L 394 36 L 407 42.5" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none"/>
+    </g>
+</svg>
